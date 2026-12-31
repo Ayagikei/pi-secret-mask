@@ -172,6 +172,6 @@ npm test   # 掩码引擎单元测试 + mock-pi 集成测试
 已验证：三钩子闭环、多占位符独立回滚、会话中 `.env` 轮换增量刷新、
 无 UI 时 ask 模式拦截、provider payload 泄漏检查。
 
-## License
+## 许可证
 
-MIT
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 是源码可见许可，不是标准 MIT。它排除 Anthropic 及第 2(a) 条定义的相关方。根据第 2(c) 条，独立用户为自身而非 Anthropic 的目的使用本项目时，可以自行选择工具。
